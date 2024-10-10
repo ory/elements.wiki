@@ -1,0 +1,80 @@
+# Changelog
+
+## Breaking Changes
+
+- **Renamed** all `Headless*` types and components to `Ory*` equivalents to better align with naming conventions:
+  - `HeadlessButtonProps` ➔ `OryNodeButtonProps`
+  - `HeadlessInputProps` ➔ `OryNodeInputProps`
+  - `HeadlessImageProps` ➔ `OryNodeImageProps`
+  - `HeadlessLabelProps` ➔ `OryNodeLabelProps`
+  - `HeadlessTextProps` ➔ `OryNodeTextProps`
+  - `HeadlessLinkButtonProps` ➔ `OryNodeAnchorProps`
+  - `HeadlessMessageProps` ➔ `OryMessageContentProps`
+  - `HeadlessMessagesProps` ➔ `OryMessageRootProps`
+  - `HeadlessFormProps` ➔ `OryFormRootProps`
+  - `HeadlessGroupProps` ➔ `OryFormGroupsProps`
+  - `HeadlessGroupContainerProps` ➔ `OryFormGroupProps`
+  - `HeadlessCurrentIdentifierProps` ➔ `OryCurrentIdentifierProps`
+  - `HorizontalDividerProps` ➔ `OryCardDividerProps`
+  - `HeadlessAuthMethodListItemProps` ➔ `OryCardAuthMethodListItemProps`
+  - `HeadlessSocialButtonProps` ➔ `OryNodeOIDCButtonProps`
+  - `HeadlessSocialButtonContainerProps` ➔ `OryFormOIDCRootProps`
+  - `HeadlessSocialButtonsProps` ➔ `OryFormOIDCButtonsProps`
+
+- **Removed** the following functions and types:
+  - Functions:
+    - `onSubmitLogin`
+    - `onSubmitRegistration`
+    - `onSubmitRecovery`
+    - `onSubmitSettings`
+    - `onSubmitVerification`
+    - `formatMessage`
+    - `formElementId`
+    - `formLabelId`
+    - `isCustomTranslations`
+  - Types:
+    - `FlowContainer`
+    - `IntlProvider`
+    - `IntlProviderProps`
+    - `CustomLanguageFormats`
+    - `CustomTranslations`
+    - `LanguageCodes`
+    - `TranslationFile`
+    - `ProviderProps`
+    - `OryComponentProvider`
+    - `OryFlowProvider`
+    - `OryFlowProviderProps`
+    - `OryFormComponents`
+    - `OryCardComponents`
+
+- **Modified** types and components:
+  - `OryIntlProviderProps` now replaces `IntlProviderProps` for internationalization support.
+  - `OryFlowComponents` structure has been updated to accommodate the new naming conventions and component hierarchy.
+  - `FlowContainerSetter` and `FlowContextValue` now expect `OryFlowContainer` instead of `FlowContainer`.
+
+## Migration Guide
+
+To upgrade to this version, please make the following changes in your codebase:
+
+1. **Update Type and Component Names:**
+   - Replace all `Headless*` prefixes with `Ory*` in your imports and code.
+   - Update component and type names according to the renaming list provided above.
+
+2. **Adjust Function Usage:**
+   - Remove any usage of the deprecated `onSubmit*` functions (`onSubmitLogin`, `onSubmitRegistration`, etc.). Implement your own submission handlers as needed.
+
+3. **Internationalization Updates:**
+   - Replace `IntlProvider` and `IntlProviderProps` with `OryIntlProviderProps`.
+   - Adjust any custom translation implementations accordingly.
+
+4. **Component Provider Changes:**
+   - Remove `OryComponentProvider`, `OryFlowProvider`, and `OryFlowProviderProps` from your code. Their functionalities are now integrated into other components or no longer necessary.
+
+5. **Type Adjustments:**
+   - Replace any usage of `FlowContainer` with the specific flow container types like `LoginFlowContainer`, `RegistrationFlowContainer`, etc.
+   - Update any references to removed types such as `CustomLanguageFormats`, `CustomTranslations`, `LanguageCodes`, and `TranslationFile`.
+
+6. **Review Component Structures:**
+   - Check the updated `OryFlowComponents` to understand the new component hierarchy and adjust your custom components if you have any overrides or extensions.
+
+By addressing these changes, your application should be compatible with the latest version of `@ory/elements-react`.
