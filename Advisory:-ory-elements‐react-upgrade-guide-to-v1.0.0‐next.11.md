@@ -17,9 +17,9 @@
   - `HeadlessCurrentIdentifierProps` ➔ `OryCurrentIdentifierProps`
   - `HorizontalDividerProps` ➔ `OryCardDividerProps`
   - `HeadlessAuthMethodListItemProps` ➔ `OryCardAuthMethodListItemProps`
-  - `HeadlessSocialButtonProps` ➔ `OryNodeOIDCButtonProps`
-  - `HeadlessSocialButtonContainerProps` ➔ `OryFormOIDCRootProps`
-  - `HeadlessSocialButtonsProps` ➔ `OryFormOIDCButtonsProps`
+  - `HeadlessSocialButtonProps` ➔ `OryNodeOidcButtonProps`
+  - `HeadlessSocialButtonContainerProps` ➔ `OryFormOidcRootProps`
+  - `HeadlessSocialButtonsProps` ➔ `OryFormOidcButtonsProps`
 
 - **Removed** the following functions and types:
   - Functions:
