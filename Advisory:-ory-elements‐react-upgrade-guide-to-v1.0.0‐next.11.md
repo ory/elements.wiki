@@ -48,9 +48,9 @@
     - `OryCardComponents`
 
 - **Modified** types and components:
-  - `OryIntlProviderProps` now replaces `IntlProviderProps` for internationalization support.
   - `OryFlowComponents` structure has been updated to accommodate the new naming conventions and component hierarchy.
   - `FlowContainerSetter` and `FlowContextValue` now expect `OryFlowContainer` instead of `FlowContainer`.
+  - Removed the need of providing your own IntlProvider, simplifying custom translation management.
 
 ## Migration Guide
 
@@ -76,5 +76,8 @@ To upgrade to this version, please make the following changes in your codebase:
 
 6. **Review Component Structures:**
    - Check the updated `OryFlowComponents` to understand the new component hierarchy and adjust your custom components if you have any overrides or extensions.
+
+7. **Easier custom translation handling**
+   - Instead of wrapping Ory Components with an `IntlProvider`, please provide your custom translations and i18n settings via the new `intl` object in the `OryClientConfiguration` passed to each flow component.
 
 By addressing these changes, your application should be compatible with the latest version of `@ory/elements-react`.
