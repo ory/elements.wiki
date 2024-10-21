@@ -80,7 +80,4 @@ To upgrade to this version, please make the following changes in your codebase:
 7. **Easier custom translation handling**
    - Instead of wrapping Ory Components with an `IntlProvider`, please provide your custom translations and i18n settings via the new `intl` object in the `OryClientConfiguration` passed to each flow component.
 
-8. **Alignment of the default theme stylesheet**
-   - Fixed the import path for the default theme stylesheet. To update, please adjust the import path from `@ory/elements-react/theme/styles.css` to `@ory/elements-react/theme/styles.css`
-
 By addressing these changes, your application should be compatible with the latest version of `@ory/elements-react`.
