@@ -64,8 +64,8 @@ To upgrade to this version, please make the following changes in your codebase:
    - Remove any usage of the deprecated `onSubmit*` functions (`onSubmitLogin`, `onSubmitRegistration`, etc.). Implement your own submission handlers as needed.
 
 3. **Internationalization Updates:**
-   - Replace `IntlProvider` and `IntlProviderProps` with `OryIntlProviderProps`.
-   - Adjust any custom translation implementations accordingly.
+   - Instead of wrapping Ory Components with an `IntlProvider`, please provide your custom translations and i18n settings via the new `intl` object in the `OryClientConfiguration` passed to each flow component.
+
 
 4. **Component Provider Changes:**
    - Remove `OryComponentProvider`, `OryFlowProvider`, and `OryFlowProviderProps` from your code. Their functionalities are now integrated into other components or no longer necessary.
@@ -76,8 +76,5 @@ To upgrade to this version, please make the following changes in your codebase:
 
 6. **Review Component Structures:**
    - Check the updated `OryFlowComponents` to understand the new component hierarchy and adjust your custom components if you have any overrides or extensions.
-
-7. **Easier custom translation handling**
-   - Instead of wrapping Ory Components with an `IntlProvider`, please provide your custom translations and i18n settings via the new `intl` object in the `OryClientConfiguration` passed to each flow component.
 
 By addressing these changes, your application should be compatible with the latest version of `@ory/elements-react`.
