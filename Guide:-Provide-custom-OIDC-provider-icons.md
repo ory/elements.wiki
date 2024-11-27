@@ -23,5 +23,6 @@ export const accountExperienceComponents: OryFlowComponentOverrides = {
     OidcButton,
   },
 }
+```
 
 Available since: [1.0.0-next.17](https://www.npmjs.com/package/@ory/elements-react/v/1.0.0-next.17)
