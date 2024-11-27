@@ -56,3 +56,5 @@ const oryProjectConfiguration = {
   },
 }
 ```
+
+Available since: [1.0.0-next.16](https://www.npmjs.com/package/@ory/elements-react/v/1.0.0-next.16)
